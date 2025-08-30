@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🕹️ SMT Draggy - Learn with Fun!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>🎮 SMT Draggy 🎮</h1>
+      <div class="level-info">
+        <div class="level-display">Level: <span id="currentLevel">1</span></div>
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+        <div class="score">Score: <span id="score">--</span></div>
+      </div>
+    </div>
+
+    <div class="game-container">
+      <div class="drag-area">
+        <h2 class="area-title">Drag These Items</h2>
+        <div class="instructions" id="instructions">
+          Drag the items to their matching spots on the right!
+        </div>
+        <div class="drag-items" id="dragItems"></div>
+      </div>
+
+      <div class="drop-area">
+        <h2 class="area-title">Drop Them Here</h2>
+        <div class="instructions" id="dropInstructions">
+          Match each item to its correct category!
+        </div>
+        <div class="drop-zones" id="dropZones"></div>
+      </div>
+    </div>
+
+    <div class="level-complete" id="levelComplete">
+      <h2 id="celebrationTitle">🎉 Level Complete! 🎉</h2>
+      <p id="celebrationText">Great job! You're learning fast!</p>
+      <button onclick="nextLevel()" id="nextButton">Next Level</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
